@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Djurayev Alisherbek va Djurayeva Gulnoza to'yiga sizni taklif qilamiz." />
+    <meta name="keywords" content="to'y, taklifnoma, wedding, Djurayev, Gulnoza" />
+    <meta name="author" content="Djurayev Family" />
+    <meta name="theme-color" content="#f4ead7" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Djurayev Alisherbek & Djurayeva Gulnoza — To'y Taklifnomasi" />
+    <meta property="og:description" content="Sizni hayotimizning eng baxtli kuniga taklif qilamiz." />
+    <meta property="og:image" content="/assets/images/og-cover.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="To'y Taklifnomasi" />
+    <meta name="twitter:description" content="Sizni hayotimizning eng baxtli kuniga taklif qilamiz." />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Inter:wght@300;400;500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Djurayev Alisherbek & Djurayeva Gulnoza — To'y Taklifnomasi</title>
+    <script type="module" crossorigin src="/assets/main-DEtkF7xg.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/gsap-CzGW6FVa.js">
+    <link rel="modulepreload" crossorigin href="/assets/three-DS_Zriy8.js">
+    <link rel="stylesheet" crossorigin href="/assets/main-CMUrnhZI.css">
+  </head>
+  <body class="bg-ivory text-pearl overflow-x-hidden antialiased">
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor-dot" aria-hidden="true"></div>
+    <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen" role="status" aria-label="Yuklanmoqda">
+      <div class="loading-ring-container">
+        <svg class="loading-ring" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="loading-ring-bg" cx="60" cy="60" r="54" />
+          <circle class="loading-ring-progress" cx="60" cy="60" r="54" />
+        </svg>
+        <div class="loading-ring-inner">
+          <span class="loading-heart">❤</span>
+        </div>
+      </div>
+      <p class="loading-text font-display text-champagne tracking-widest uppercase text-sm mt-8">
+        Tayyorlanmoqda...
+      </p>
+      <div class="loading-progress-bar">
+        <div class="loading-progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Intro Scenes (pre-scroll) -->
+    <div id="intro-container" class="intro-container">
+      <!-- Scene 1: Bismillah -->
+      <section id="scene-bismillah" class="scene scene-bismillah" aria-label="Bismillah">
+        <div class="scene-bismillah-content">
+          <p id="bismillah-text" class="bismillah-text font-display"></p>
+        </div>
+      </section>
+
+      <!-- Scene 2 & 3: Envelope -->
+      <section id="scene-envelope" class="scene scene-envelope" aria-label="Taklifnoma">
+        <canvas id="envelope-canvas" aria-hidden="true"></canvas>
+        <div class="envelope-overlay">
+          <div class="envelope-particles" id="envelope-particles" aria-hidden="true"></div>
+          <button
+            id="open-envelope-btn"
+            class="magnetic-btn open-envelope-btn"
+            aria-label="Taklifnomani ochish"
+          >
+            <span class="btn-text">Taklifnomani ochish</span>
+            <span class="btn-glow"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Scene 4: Couple Names Hero -->
+      <section id="scene-hero" class="scene scene-hero" aria-label="Juftlik">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-content">
+          <div class="hero-names">
+            <h1 id="hero-groom" class="hero-name font-display"></h1>
+            <div class="hero-heart" aria-hidden="true">❤</div>
+            <h1 id="hero-bride" class="hero-name font-display"></h1>
+          </div>
+          <p id="hero-invitation" class="hero-invitation font-sans"></p>
+          <div class="hero-decor hero-decor-left" aria-hidden="true"></div>
+          <div class="hero-decor hero-decor-right" aria-hidden="true"></div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Main Scroll Content -->
+    <main id="main-content" class="main-content opacity-0 pointer-events-none">
+      <!-- Scene 5: Countdown -->
+      <section id="scene-countdown" class="section section-countdown" aria-labelledby="countdown-title">
+        <div class="section-inner">
+          <h2 id="countdown-title" class="section-title font-display"></h2>
+          <p id="countdown-subtitle" class="section-subtitle font-sans"></p>
+          <div class="countdown-grid" role="timer" aria-live="polite">
+            <div class="countdown-item">
+              <div class="flip-card" data-unit="days">
+                <div class="flip-card-inner">
+                  <span class="flip-value" id="countdown-days">00</span>
+                </div>
+              </div>
+              <span class="countdown-label font-sans" id="label-days"></span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-item">
+              <div class="flip-card" data-unit="hours">
+                <div class="flip-card-inner">
+                  <span class="flip-value" id="countdown-hours">00</span>
+                </div>
+              </div>
+              <span class="countdown-label font-sans" id="label-hours"></span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-item">
+              <div class="flip-card" data-unit="minutes">
+                <div class="flip-card-inner">
+                  <span class="flip-value" id="countdown-minutes">00</span>
+                </div>
+              </div>
+              <span class="countdown-label font-sans" id="label-minutes"></span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-item">
+              <div class="flip-card" data-unit="seconds">
+                <div class="flip-card-inner">
+                  <span class="flip-value" id="countdown-seconds">00</span>
+                </div>
+              </div>
+              <span class="countdown-label font-sans" id="label-seconds"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 6: Wedding Info -->
+      <section id="scene-info" class="section section-info" aria-labelledby="info-title">
+        <div class="section-inner">
+          <div class="info-cards">
+            <div class="glass-card info-card" data-animate="fade-up">
+              <div class="info-icon" id="info-date-icon" aria-hidden="true"></div>
+              <h3 class="info-label font-sans" id="info-date-label"></h3>
+              <p class="info-value font-display" id="info-date-value"></p>
+            </div>
+            <div class="glass-card info-card" data-animate="fade-up">
+              <div class="info-icon" id="info-time-icon" aria-hidden="true"></div>
+              <h3 class="info-label font-sans" id="info-time-label"></h3>
+              <p class="info-value font-display" id="info-time-value"></p>
+            </div>
+            <div class="glass-card info-card" data-animate="fade-up">
+              <div class="info-icon" id="info-venue-icon" aria-hidden="true"></div>
+              <h3 class="info-label font-sans" id="info-venue-label"></h3>
+              <p class="info-value font-display" id="info-venue-value"></p>
+              <p class="info-address font-body" id="info-venue-address"></p>
+            </div>
+          </div>
+          <a
+            id="maps-link-btn"
+            href="#"
+            class="magnetic-btn maps-btn"
+            aria-label="Xaritada ko'rish"
+          >
+            <span id="maps-link-text"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Scene 7: Google Map -->
+      <section id="scene-map" class="section section-map" aria-label="Xarita">
+        <div class="section-inner">
+          <div class="map-container glass-card">
+            <iframe
+              id="google-map"
+              title="To'y manzili xaritada"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <a id="map-open-link" class="map-overlay-link" href="#" aria-label="Xaritani ochish"></a>
+          </div>
+          <a
+            id="navigator-btn"
+            href="#"
+            class="magnetic-btn navigator-btn"
+            aria-label="Navigatorni ochish"
+          >
+            <span id="navigator-text"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Scene 9: RSVP -->
+      <section id="scene-rsvp" class="section section-rsvp" aria-labelledby="rsvp-title">
+        <div class="section-inner">
+          <h2 id="rsvp-title" class="section-title font-display">Tasdiqlash</h2>
+          <p id="rsvp-subtitle" class="section-subtitle font-sans">Kelasizmi? Iltimos, javobingizni bildiring</p>
+          <form id="rsvp-form" class="glass-card rsvp-form" data-animate="fade-up">
+            <div class="form-group">
+              <label for="rsvp-name" class="form-label font-sans">Ismingiz va familyangiz</label>
+              <input type="text" id="rsvp-name" class="form-input" required placeholder="Ismingizni kiriting">
+            </div>
+            <div class="form-group">
+              <label for="rsvp-guests" class="form-label font-sans">Keltiradigan mehmonlar soni</label>
+              <input type="number" id="rsvp-guests" class="form-input" min="0" value="0" placeholder="0">
+            </div>
+            <div class="form-group">
+              <label class="form-label font-sans">Kelishingizni tasdiqlang</label>
+              <div class="form-radio-group">
+                <label class="form-radio">
+                  <input type="radio" name="rsvp-attending" value="yes" required>
+                  <span class="radio-circle"></span>
+                  <span>Ha, kelaaman!</span>
+                </label>
+                <label class="form-radio">
+                  <input type="radio" name="rsvp-attending" value="no" required>
+                  <span class="radio-circle"></span>
+                  <span>Afsuski, kela olmayman</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="rsvp-message" class="form-label font-sans">Qo'shimcha xabar (ixtiyoriy)</label>
+              <textarea id="rsvp-message" class="form-textarea" placeholder="Xabaringizni yozing..."></textarea>
+            </div>
+            <button type="submit" id="rsvp-submit" class="magnetic-btn rsvp-submit-btn">
+              <span>Yuborish</span>
+            </button>
+          </form>
+          <iframe id="rsvp-iframe" name="rsvp-iframe" style="display:none" aria-hidden="true"></iframe>
+          <div class="leaf-decor leaf-bottom-right" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Scene 11: Footer -->
+      <footer id="scene-footer" class="section section-footer" aria-label="Footer">
+        <canvas id="footer-canvas" aria-hidden="true"></canvas>
+        <div class="footer-content">
+          <p id="footer-text" class="footer-text font-display"></p>
+          <div class="footer-hearts" aria-hidden="true">
+            <span>❤</span><span>❤</span><span>❤</span>
+          </div>
+          <p class="footer-names font-script">
+            <span id="footer-groom"></span> & <span id="footer-bride"></span>
+          </p>
+          <p class="footer-date font-sans" id="footer-date"></p>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Scene 10: Music Player -->
+    <div id="music-player" class="music-player" role="region" aria-label="Musiqa pleer">
+      <button id="music-toggle" class="music-toggle magnetic-btn" aria-label="Musiqani yoqish">
+        <span id="music-icon" aria-hidden="true"></span>
+      </button>
+      <div class="music-info">
+        <p class="music-title font-sans" id="music-title"></p>
+        <div class="music-visualizer" id="music-visualizer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <audio id="bg-music" preload="none" loop></audio>
+    </div>
+
+  </body>
+</html>

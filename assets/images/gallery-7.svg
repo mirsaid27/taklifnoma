@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <rect fill="#0B0B0B" width="800" height="900"/>
+  <path d="M400,200 Q500,350 400,500 Q300,350 400,200" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.4"/>
+  <text x="400" y="620" text-anchor="middle" fill="#E6C89C" font-family="Georgia,serif" font-size="22" letter-spacing="6">GALLERY 7</text>
+</svg>
