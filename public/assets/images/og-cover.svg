@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0B0B"/>
+      <stop offset="100%" style="stop-color:#121212"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="280" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="48" font-weight="300">Djurayev Alisherbek</text>
+  <text x="600" y="340" text-anchor="middle" fill="#E6C89C" font-size="32">d</text>
+  <text x="600" y="400" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="48" font-weight="300">Djurayeva Gulnoza</text>
+  <text x="600" y="480" text-anchor="middle" fill="#F6F3EE" font-family="sans-serif" font-size="20" letter-spacing="4">26 AVGUST 2026</text>
+</svg>
